@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>BrewLine</title>
         <item>
-            <title>1.0.13</title>
-            <pubDate>Fri, 06 Nov 2026 23:09:33 -0600</pubDate>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+            <title>1.0.14</title>
+            <pubDate>Mon, 09 Nov 2026 16:11:52 -0600</pubDate>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description>Adds a Send anyway confirmation for completed duplicate messages in Google Voice and Messages.</description>
-            <enclosure url="https://raw.githubusercontent.com/reidstites/brewline-downloads/30e0440912502f0b540271764dcad7784457b60f/downloads/voice/BrewLine-128.zip" length="11696919" type="application/octet-stream" sparkle:edSignature="o2aJ0hv3SikFi0b1naIGgnCcHgkvx3QUPZ0s/jf+sBu+dlSyhUajMjdvsJVJ3d7lsv6Uzq+EnOUgke0aKXU/DQ=="></enclosure>
+            <description>Improves large-inbox performance with indexed history, lighter background sync and fewer app-wide redraws.</description>
+            <enclosure url="https://raw.githubusercontent.com/reidstites/brewline-downloads/da83e32f609602f04620d7c045db239d119642ae/downloads/voice/BrewLine-130.zip" length="11790500" type="application/octet-stream" sparkle:edSignature="CxUi/6zKcnKr9QvYI/c6OIgNP/5r1ZzShhni37L9hYUmLm8C/HsRe44tKePVeMJZDXImbyXfrW+vxtuVJiuHBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: b4uJFb59xH0Alq64WZuIiIPsZQj26jcaj4TOZiQ8WrReSbPo5113N/Ji8F9vU5hn8EZY8miWc9q9NktaqCIjDA==
-length: 1333
+edSignature: Vpygrnkn7Fjm41rdJamZh2RxM0GqV9AOr3WtNa22R3iovvg7Yvsuhsodj5ZPRt5g2Yp5zCxLq+kCbTWcErnjDg==
+length: 1345
 -->
