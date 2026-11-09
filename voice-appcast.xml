@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>BrewLine</title>
         <item>
-            <title>1.0.14</title>
-            <pubDate>Mon, 09 Nov 2026 16:11:52 -0600</pubDate>
-            <sparkle:version>130</sparkle:version>
-            <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+            <title>1.0.15</title>
+            <pubDate>Mon, 09 Nov 2026 16:46:56 -0600</pubDate>
+            <sparkle:version>131</sparkle:version>
+            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description>Improves large-inbox performance with indexed history, lighter background sync and fewer app-wide redraws.</description>
-            <enclosure url="https://raw.githubusercontent.com/reidstites/brewline-downloads/da83e32f609602f04620d7c045db239d119642ae/downloads/voice/BrewLine-130.zip" length="11790500" type="application/octet-stream" sparkle:edSignature="CxUi/6zKcnKr9QvYI/c6OIgNP/5r1ZzShhni37L9hYUmLm8C/HsRe44tKePVeMJZDXImbyXfrW+vxtuVJiuHBQ=="></enclosure>
+            <description>Speeds up screen switching and opening long conversations by caching batch results and showing recent messages first.</description>
+            <enclosure url="https://raw.githubusercontent.com/reidstites/brewline-downloads/e8334feb9e6d4d0cbe4f3bc20aca2ed30d90906d/downloads/voice/BrewLine-131.zip" length="11813316" type="application/octet-stream" sparkle:edSignature="KGLY9FRJw+Cf2AvUkf9WWJ6eIoQaPl5G+NIkhieDITTKLPcdXYcefqmfBCIp/WGhUeasjjDyKHNHNtS/zlbyBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Vpygrnkn7Fjm41rdJamZh2RxM0GqV9AOr3WtNa22R3iovvg7Yvsuhsodj5ZPRt5g2Yp5zCxLq+kCbTWcErnjDg==
-length: 1345
+edSignature: s4Wf0ySllx+EZatWOCVk90S+D4ISbYWOPqo/2U+Ha+Lip8eh1hx4azWStGqbiw+GF6Ax4+qyaFCzrbR019UrCg==
+length: 1356
 -->
