@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>BrewLine</title>
         <item>
-            <title>1.0.15</title>
-            <pubDate>Mon, 09 Nov 2026 16:46:56 -0600</pubDate>
-            <sparkle:version>131</sparkle:version>
-            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+            <title>1.0.16</title>
+            <pubDate>Tue, 01 Dec 2026 12:03:02 -0600</pubDate>
+            <sparkle:version>132</sparkle:version>
+            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description>Speeds up screen switching and opening long conversations by caching batch results and showing recent messages first.</description>
-            <enclosure url="https://raw.githubusercontent.com/reidstites/brewline-downloads/e8334feb9e6d4d0cbe4f3bc20aca2ed30d90906d/downloads/voice/BrewLine-131.zip" length="11813316" type="application/octet-stream" sparkle:edSignature="KGLY9FRJw+Cf2AvUkf9WWJ6eIoQaPl5G+NIkhieDITTKLPcdXYcefqmfBCIp/WGhUeasjjDyKHNHNtS/zlbyBQ=="></enclosure>
+            <description>Fixes Jotform refresh in Messages mode so new forms appear in Stand settings. Archived forms are removed from the choices.</description>
+            <enclosure url="https://raw.githubusercontent.com/reidstites/brewline-downloads/b1efc92735307cec0c0320412e4b663c224a6781/downloads/voice/BrewLine-132.zip" length="11813874" type="application/octet-stream" sparkle:edSignature="Zb3bthC6hwNW3WQXnBWM0AuNbgfYWDvXsLSvXQzJpjxoXGaEM13iu6imLWkmM1Rbo/x/K2OB/iUJajKmh6pRBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: s4Wf0ySllx+EZatWOCVk90S+D4ISbYWOPqo/2U+Ha+Lip8eh1hx4azWStGqbiw+GF6Ax4+qyaFCzrbR019UrCg==
-length: 1356
+edSignature: zFRDV/0NILGlDV/xTK8WuQraUalIyQyV+qI663S0j8TV57a5SHm6oaqDjfvPppQum4CJADg6CwbuCmhQ6IHqBg==
+length: 1361
 -->
